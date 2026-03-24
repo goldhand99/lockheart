@@ -1,0 +1,815 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0062D918B76C876BC888AA46 /* NavigationItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5152B5764F666BB2B9DE83EF /* NavigationItem.swift */; };
+		054A461F5612C063D70D9986 /* DeviceActivityService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A673B91C78F23AC15604548 /* DeviceActivityService.swift */; };
+		0917E1D26CE30E36B2E0C23B /* StreakViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB240B73776FA6DB08468B2C /* StreakViewModel.swift */; };
+		0B5E00F18818CC9CF9269EBD /* PartnerSetupPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4271716D001E52AEA002411 /* PartnerSetupPage.swift */; };
+		127FE20C73B5CDE615CB47C2 /* FirestoreService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B899F0191D43C66D36AD4FA /* FirestoreService.swift */; };
+		12A4E7211910C404D1D8F97C /* HomePageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E23167B311FC9B9CAF5FDD0 /* HomePageView.swift */; };
+		154921D0CD4CE98846B228B7 /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07757301D361B805BEF3FDF3 /* SplashView.swift */; };
+		1AF5A69456E24548BE4FA377 /* HeartButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC5786244ACCABB56C451B37 /* HeartButtonStyle.swift */; };
+		1B803401795554A7955D9E13 /* Color+Hex.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBF348EBCFD0F413702FF4BF /* Color+Hex.swift */; };
+		1D63B20D69256E1539B1336D /* NamePage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5184CED7DAB65E260F8D5BD5 /* NamePage.swift */; };
+		211F7BDE2039751048AB3ACC /* UserDefaultsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B8B33086539910B508A41B3 /* UserDefaultsStore.swift */; };
+		25D6FD372112C1792F5524B6 /* AppGroupStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D4FBB7A38CACA57D711E645 /* AppGroupStore.swift */; };
+		29524C8B013F4366AD66661B /* OnboardingPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 160980A5CEA4C700F9067F3E /* OnboardingPage.swift */; };
+		2A5D0FAB693C3703607CE512 /* WelcomePage.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD8B8B076E140810A10A15D4 /* WelcomePage.swift */; };
+		3006319C9D21A7C5F9EB3677 /* AsyncButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96301A2889E43D428E289D59 /* AsyncButton.swift */; };
+		36D0E467118F60A0ED242025 /* AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94ECE5A34C4002204D9CEB65 /* AppViewModel.swift */; };
+		3729299A4797A1333550E416 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BD1A47FBFFC725BA2AF9323 /* HomeViewModel.swift */; };
+		3770D01632195B7A2745D509 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 6279137CB2EAA0E003F5CAA6 /* FirebaseAuth */; };
+		45622D8E9699C3AED6BB63FC /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 21EECD7EF731684FAB35EF18 /* FirebaseFirestore */; };
+		5766D4B4717E176C138D80AF /* KeyStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7FA3599968751B73D560338 /* KeyStore.swift */; };
+		5DF8DC24CBE028A37736E328 /* OnboardingContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEFD7B3979F9FC7D6DE057E8 /* OnboardingContainerView.swift */; };
+		6029B17A8283FBBF48F0DB04 /* SettingsPageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87526C6100CBEA902D155CB6 /* SettingsPageView.swift */; };
+		609E4221B150578C727BD0A9 /* LockStateManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C418F919B77D4F876B6E0E2 /* LockStateManager.swift */; };
+		6C8A2DCFF02B2560B158AA87 /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5ECFCF20546C999D0EEB37DD /* SettingsViewModel.swift */; };
+		6C8FDB3384B24EB60949A832 /* OnboardingPageContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CE5A9B3CF595E5BB2ADE1E3 /* OnboardingPageContainerView.swift */; };
+		767E6C5605B6F6F5FAF126DE /* DeviceActivityMonitorExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 937FE9E34219007CEC4DFD8E /* DeviceActivityMonitorExtension.swift */; };
+		7B60CD9C4611141BA85E44F9 /* AppRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 514E6C3F5A997B6A82C83532 /* AppRootView.swift */; };
+		830E4335DF46DA37E26C393B /* MainAppCoordinatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E738976CBF24E955C603EAD0 /* MainAppCoordinatorView.swift */; };
+		83C9CBDC91C59B7839EF9AA2 /* PairingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9A1D1016786D80BCB3BE940 /* PairingService.swift */; };
+		850F52837756C1039838E33F /* StreakCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 778771228E6043664FD01CC2 /* StreakCoordinator.swift */; };
+		8CEED7984718103DF8001D9C /* NavigationScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05CF4C5CA8A7A7EC90701B5E /* NavigationScreen.swift */; };
+		901B5E9BDB6D599F71692D0A /* HeartLockApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA73AC4D40DEDF0F464AE19B /* HeartLockApp.swift */; };
+		977E014D73455686FB071A10 /* MainAppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = D77F22EA25EB1B06DAA560F2 /* MainAppCoordinator.swift */; };
+		9829E35F926236AD3C603591 /* ViewCoordinatorExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69BD1087B6B937FDEF8261FA /* ViewCoordinatorExtension.swift */; };
+		9D061997DB9169D336912114 /* NavigationFlowCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0156BF23578AB8B07EE7E3F5 /* NavigationFlowCoordinator.swift */; };
+		A030D437D8C4D9926D127F14 /* CoordinatedViewModifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF586FC3D8D176B1E966F101 /* CoordinatedViewModifier.swift */; };
+		A7CF520733AD38CF44A75DAE /* View+ReadSize.swift in Sources */ = {isa = PBXBuildFile; fileRef = 921FBB1A37ACB0D6543A4B8D /* View+ReadSize.swift */; };
+		AEA3448E14E72C10DA8D1659 /* HeartLockDeviceActivity.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 06F8EF8CFF0A1DA4FF84C372 /* HeartLockDeviceActivity.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		B703A55ABCFF0AA72C65328F /* HeartColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0483A4AC0D875EB505FAB8E7 /* HeartColors.swift */; };
+		B9611FE2A23E12280878F138 /* AppPickerPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63B078FE08CD6EE2DC787305 /* AppPickerPage.swift */; };
+		B9D837D37C1328F84C877713 /* StreakBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4ECAFE1F5E44A9846E527BD6 /* StreakBadge.swift */; };
+		BAF1A1ED4E424F380C4C87C6 /* OnboardingCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = D35C22E3A301421849F59E28 /* OnboardingCoordinator.swift */; };
+		BEF3DF604E360604515A4B67 /* SettingsCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A04791A9B042B70DBFB2E00 /* SettingsCoordinator.swift */; };
+		C313E4430BEE7BA8FE7BC153 /* AnimationHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BF45F1B1941A62D8FCE3D28 /* AnimationHelpers.swift */; };
+		C8AB1792FC445B687F3BCB41 /* HomeCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 134A372A2931518085D4B2D9 /* HomeCoordinator.swift */; };
+		C90AFE3A93B533DD4535E00A /* SheetService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA0F084C9E9A6F175198292C /* SheetService.swift */; };
+		CCBCB3266D55C89B25F41DC8 /* NavigationStackEmbed.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06732CDDE8A03F2A7EF42136 /* NavigationStackEmbed.swift */; };
+		CE1C1A40DD17D0907B9CD7BA /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = 97A7CEF470C4646B920C0ACF /* FirebaseMessaging */; };
+		CE8149CFEB24E6C4386D17CD /* BlockingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 933DF272FADE7E41D35F2385 /* BlockingService.swift */; };
+		D190D5B20FFB4B2EE22B4E8E /* StreakPageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 662F47F5D0E4E066433C06AE /* StreakPageView.swift */; };
+		D30797E409CF6205D8A73FB0 /* ErrorBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB37C994DD488CC6F0A23E2B /* ErrorBanner.swift */; };
+		DDEEF552700EEA4444308ED2 /* HeartLockView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1054CAC572252EADC9C04C6D /* HeartLockView.swift */; };
+		DF02F4B3500B6DEAEF0C053B /* HapticService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CA46DD2CDDC72D0A9DDCD97 /* HapticService.swift */; };
+		E896D46CF622E5FE11D6FC76 /* UserDefault.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2BF22491B902643CE8E38BF /* UserDefault.swift */; };
+		E9F9D1B1361E1B6E288271BC /* NavigationStackWithCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF0460CF38D7B9803223F1F7 /* NavigationStackWithCoordinator.swift */; };
+		F39559E32566014E733376D2 /* OnboardingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BD5F042551E09A638C93479 /* OnboardingViewModel.swift */; };
+		F42592F9CB2182602E15A2AC /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3575AC78F8F5CAD40A1471CB /* NotificationService.swift */; };
+		FB646F890323AE900E5CB5CD /* PermissionsPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D7440AAAC665F44D30B1104 /* PermissionsPage.swift */; };
+		FD4E7E558ED399EE85307653 /* CoordinatorBinding.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7F0C45BE3F2F537DD0994BB /* CoordinatorBinding.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		36E09EFF9E0D6A8429BFBB24 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 11EE700F2FB913772D257664 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3D2AB8733B9D86EB7ACBF82E;
+			remoteInfo = HeartLockDeviceActivity;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		FE843F527A212D222018723B /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				AEA3448E14E72C10DA8D1659 /* HeartLockDeviceActivity.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0156BF23578AB8B07EE7E3F5 /* NavigationFlowCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationFlowCoordinator.swift; sourceTree = "<group>"; };
+		0483A4AC0D875EB505FAB8E7 /* HeartColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeartColors.swift; sourceTree = "<group>"; };
+		05CF4C5CA8A7A7EC90701B5E /* NavigationScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationScreen.swift; sourceTree = "<group>"; };
+		06732CDDE8A03F2A7EF42136 /* NavigationStackEmbed.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationStackEmbed.swift; sourceTree = "<group>"; };
+		06F8EF8CFF0A1DA4FF84C372 /* HeartLockDeviceActivity.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = HeartLockDeviceActivity.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		07757301D361B805BEF3FDF3 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
+		1054CAC572252EADC9C04C6D /* HeartLockView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeartLockView.swift; sourceTree = "<group>"; };
+		134A372A2931518085D4B2D9 /* HomeCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeCoordinator.swift; sourceTree = "<group>"; };
+		14983143AD2559EE92E78D8D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		160980A5CEA4C700F9067F3E /* OnboardingPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingPage.swift; sourceTree = "<group>"; };
+		1A04791A9B042B70DBFB2E00 /* SettingsCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsCoordinator.swift; sourceTree = "<group>"; };
+		1B899F0191D43C66D36AD4FA /* FirestoreService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirestoreService.swift; sourceTree = "<group>"; };
+		1BF45F1B1941A62D8FCE3D28 /* AnimationHelpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimationHelpers.swift; sourceTree = "<group>"; };
+		1E1FDA63302ECEFE7E63E29B /* HeartLockDeviceActivity.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = HeartLockDeviceActivity.entitlements; sourceTree = "<group>"; };
+		2A673B91C78F23AC15604548 /* DeviceActivityService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceActivityService.swift; sourceTree = "<group>"; };
+		3575AC78F8F5CAD40A1471CB /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		44A434E53BBD5ABEAB9F88A0 /* HeartLock.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = HeartLock.entitlements; sourceTree = "<group>"; };
+		4B8B33086539910B508A41B3 /* UserDefaultsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDefaultsStore.swift; sourceTree = "<group>"; };
+		4BD5F042551E09A638C93479 /* OnboardingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingViewModel.swift; sourceTree = "<group>"; };
+		4ECAFE1F5E44A9846E527BD6 /* StreakBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreakBadge.swift; sourceTree = "<group>"; };
+		514E6C3F5A997B6A82C83532 /* AppRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRootView.swift; sourceTree = "<group>"; };
+		5152B5764F666BB2B9DE83EF /* NavigationItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationItem.swift; sourceTree = "<group>"; };
+		5184CED7DAB65E260F8D5BD5 /* NamePage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NamePage.swift; sourceTree = "<group>"; };
+		5CA46DD2CDDC72D0A9DDCD97 /* HapticService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticService.swift; sourceTree = "<group>"; };
+		5ECFCF20546C999D0EEB37DD /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewModel.swift; sourceTree = "<group>"; };
+		63B078FE08CD6EE2DC787305 /* AppPickerPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppPickerPage.swift; sourceTree = "<group>"; };
+		662F47F5D0E4E066433C06AE /* StreakPageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreakPageView.swift; sourceTree = "<group>"; };
+		69BD1087B6B937FDEF8261FA /* ViewCoordinatorExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewCoordinatorExtension.swift; sourceTree = "<group>"; };
+		6C418F919B77D4F876B6E0E2 /* LockStateManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LockStateManager.swift; sourceTree = "<group>"; };
+		6D4FBB7A38CACA57D711E645 /* AppGroupStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppGroupStore.swift; sourceTree = "<group>"; };
+		778771228E6043664FD01CC2 /* StreakCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreakCoordinator.swift; sourceTree = "<group>"; };
+		7CE5A9B3CF595E5BB2ADE1E3 /* OnboardingPageContainerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingPageContainerView.swift; sourceTree = "<group>"; };
+		7D2681EDEA5B4F20B0ED761E /* HeartLock.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = HeartLock.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		87526C6100CBEA902D155CB6 /* SettingsPageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsPageView.swift; sourceTree = "<group>"; };
+		8A23BED32E24AF61C2D842CF /* DeviceActivityExtension-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "DeviceActivityExtension-Info.plist"; sourceTree = "<group>"; };
+		8BD1A47FBFFC725BA2AF9323 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		8E23167B311FC9B9CAF5FDD0 /* HomePageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomePageView.swift; sourceTree = "<group>"; };
+		921FBB1A37ACB0D6543A4B8D /* View+ReadSize.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+ReadSize.swift"; sourceTree = "<group>"; };
+		933DF272FADE7E41D35F2385 /* BlockingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlockingService.swift; sourceTree = "<group>"; };
+		937FE9E34219007CEC4DFD8E /* DeviceActivityMonitorExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceActivityMonitorExtension.swift; sourceTree = "<group>"; };
+		94ECE5A34C4002204D9CEB65 /* AppViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppViewModel.swift; sourceTree = "<group>"; };
+		96301A2889E43D428E289D59 /* AsyncButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AsyncButton.swift; sourceTree = "<group>"; };
+		9D7440AAAC665F44D30B1104 /* PermissionsPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionsPage.swift; sourceTree = "<group>"; };
+		A7FA3599968751B73D560338 /* KeyStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyStore.swift; sourceTree = "<group>"; };
+		AEFD7B3979F9FC7D6DE057E8 /* OnboardingContainerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingContainerView.swift; sourceTree = "<group>"; };
+		BB240B73776FA6DB08468B2C /* StreakViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreakViewModel.swift; sourceTree = "<group>"; };
+		BF586FC3D8D176B1E966F101 /* CoordinatedViewModifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoordinatedViewModifier.swift; sourceTree = "<group>"; };
+		C2BF22491B902643CE8E38BF /* UserDefault.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDefault.swift; sourceTree = "<group>"; };
+		CA73AC4D40DEDF0F464AE19B /* HeartLockApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeartLockApp.swift; sourceTree = "<group>"; };
+		CD8B8B076E140810A10A15D4 /* WelcomePage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomePage.swift; sourceTree = "<group>"; };
+		D35C22E3A301421849F59E28 /* OnboardingCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingCoordinator.swift; sourceTree = "<group>"; };
+		D4271716D001E52AEA002411 /* PartnerSetupPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PartnerSetupPage.swift; sourceTree = "<group>"; };
+		D77F22EA25EB1B06DAA560F2 /* MainAppCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainAppCoordinator.swift; sourceTree = "<group>"; };
+		DA0F084C9E9A6F175198292C /* SheetService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SheetService.swift; sourceTree = "<group>"; };
+		DBF348EBCFD0F413702FF4BF /* Color+Hex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Hex.swift"; sourceTree = "<group>"; };
+		E738976CBF24E955C603EAD0 /* MainAppCoordinatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainAppCoordinatorView.swift; sourceTree = "<group>"; };
+		E9A1D1016786D80BCB3BE940 /* PairingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PairingService.swift; sourceTree = "<group>"; };
+		EB37C994DD488CC6F0A23E2B /* ErrorBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorBanner.swift; sourceTree = "<group>"; };
+		EF0460CF38D7B9803223F1F7 /* NavigationStackWithCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationStackWithCoordinator.swift; sourceTree = "<group>"; };
+		F7F0C45BE3F2F537DD0994BB /* CoordinatorBinding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoordinatorBinding.swift; sourceTree = "<group>"; };
+		FC5786244ACCABB56C451B37 /* HeartButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeartButtonStyle.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BF9729A43C6B1258A7825AA5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3770D01632195B7A2745D509 /* FirebaseAuth in Frameworks */,
+				45622D8E9699C3AED6BB63FC /* FirebaseFirestore in Frameworks */,
+				CE1C1A40DD17D0907B9CD7BA /* FirebaseMessaging in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0003BE2F370DABDFDCA60D99 /* Streak */ = {
+			isa = PBXGroup;
+			children = (
+				778771228E6043664FD01CC2 /* StreakCoordinator.swift */,
+				662F47F5D0E4E066433C06AE /* StreakPageView.swift */,
+				BB240B73776FA6DB08468B2C /* StreakViewModel.swift */,
+			);
+			path = Streak;
+			sourceTree = "<group>";
+		};
+		07FB3BFF751CA30CBE73E463 /* AppRoot */ = {
+			isa = PBXGroup;
+			children = (
+				514E6C3F5A997B6A82C83532 /* AppRootView.swift */,
+				94ECE5A34C4002204D9CEB65 /* AppViewModel.swift */,
+				07757301D361B805BEF3FDF3 /* SplashView.swift */,
+			);
+			path = AppRoot;
+			sourceTree = "<group>";
+		};
+		26298A687AC917C18A28889D /* HeartLock */ = {
+			isa = PBXGroup;
+			children = (
+				78CEB76646267C0847720365 /* App */,
+				07FB3BFF751CA30CBE73E463 /* AppRoot */,
+				AD24074784D730719AF22B98 /* Blocking */,
+				4AED5CF394247695EA765E1D /* Components */,
+				7E40E1602B2EBA1402717A83 /* Extensions */,
+				79128CB8B7F338BF770C454B /* Modifiers */,
+				6F5EDCF2583FD7309B728465 /* Onboarding */,
+				91A61DE8AF96ED1B5C38E76E /* Persistence */,
+				E8028FA93F0EE304F05E9644 /* Services */,
+				AAB46A7C2216254AE1DB5BA9 /* Utilities */,
+				44A434E53BBD5ABEAB9F88A0 /* HeartLock.entitlements */,
+				CA73AC4D40DEDF0F464AE19B /* HeartLockApp.swift */,
+				14983143AD2559EE92E78D8D /* Info.plist */,
+			);
+			path = HeartLock;
+			sourceTree = "<group>";
+		};
+		293A35747EEDFDAF944B3A42 /* MainApp */ = {
+			isa = PBXGroup;
+			children = (
+				D77F22EA25EB1B06DAA560F2 /* MainAppCoordinator.swift */,
+				E738976CBF24E955C603EAD0 /* MainAppCoordinatorView.swift */,
+			);
+			path = MainApp;
+			sourceTree = "<group>";
+		};
+		33E8B0DE40FB7ED8AFE8FCBD /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				1A04791A9B042B70DBFB2E00 /* SettingsCoordinator.swift */,
+				87526C6100CBEA902D155CB6 /* SettingsPageView.swift */,
+				5ECFCF20546C999D0EEB37DD /* SettingsViewModel.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		4AED5CF394247695EA765E1D /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				96301A2889E43D428E289D59 /* AsyncButton.swift */,
+				EB37C994DD488CC6F0A23E2B /* ErrorBanner.swift */,
+				1054CAC572252EADC9C04C6D /* HeartLockView.swift */,
+				4ECAFE1F5E44A9846E527BD6 /* StreakBadge.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		65591178DE476CDD7E5D6F6D /* Coordinator */ = {
+			isa = PBXGroup;
+			children = (
+				BF586FC3D8D176B1E966F101 /* CoordinatedViewModifier.swift */,
+				F7F0C45BE3F2F537DD0994BB /* CoordinatorBinding.swift */,
+				0156BF23578AB8B07EE7E3F5 /* NavigationFlowCoordinator.swift */,
+				5152B5764F666BB2B9DE83EF /* NavigationItem.swift */,
+				05CF4C5CA8A7A7EC90701B5E /* NavigationScreen.swift */,
+				06732CDDE8A03F2A7EF42136 /* NavigationStackEmbed.swift */,
+				EF0460CF38D7B9803223F1F7 /* NavigationStackWithCoordinator.swift */,
+				DA0F084C9E9A6F175198292C /* SheetService.swift */,
+				69BD1087B6B937FDEF8261FA /* ViewCoordinatorExtension.swift */,
+			);
+			path = Coordinator;
+			sourceTree = "<group>";
+		};
+		6F5EDCF2583FD7309B728465 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				F55F02DBAFBC82E0EF22A88F /* Pages */,
+				AEFD7B3979F9FC7D6DE057E8 /* OnboardingContainerView.swift */,
+				D35C22E3A301421849F59E28 /* OnboardingCoordinator.swift */,
+				160980A5CEA4C700F9067F3E /* OnboardingPage.swift */,
+				7CE5A9B3CF595E5BB2ADE1E3 /* OnboardingPageContainerView.swift */,
+				4BD5F042551E09A638C93479 /* OnboardingViewModel.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		750BF8D65EEC7E061B37C80A = {
+			isa = PBXGroup;
+			children = (
+				26298A687AC917C18A28889D /* HeartLock */,
+				AD8A150158B7C69FFF980E78 /* HeartLockDeviceActivity */,
+				CDCF5FB10E50B2F4A5CFCD70 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		78CEB76646267C0847720365 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				ADED24034C4D705E11C525C0 /* Home */,
+				293A35747EEDFDAF944B3A42 /* MainApp */,
+				33E8B0DE40FB7ED8AFE8FCBD /* Settings */,
+				0003BE2F370DABDFDCA60D99 /* Streak */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		79128CB8B7F338BF770C454B /* Modifiers */ = {
+			isa = PBXGroup;
+			children = (
+				FC5786244ACCABB56C451B37 /* HeartButtonStyle.swift */,
+			);
+			path = Modifiers;
+			sourceTree = "<group>";
+		};
+		7E40E1602B2EBA1402717A83 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				DBF348EBCFD0F413702FF4BF /* Color+Hex.swift */,
+				921FBB1A37ACB0D6543A4B8D /* View+ReadSize.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		91A61DE8AF96ED1B5C38E76E /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				6D4FBB7A38CACA57D711E645 /* AppGroupStore.swift */,
+				A7FA3599968751B73D560338 /* KeyStore.swift */,
+				C2BF22491B902643CE8E38BF /* UserDefault.swift */,
+				4B8B33086539910B508A41B3 /* UserDefaultsStore.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		AAB46A7C2216254AE1DB5BA9 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				65591178DE476CDD7E5D6F6D /* Coordinator */,
+				1BF45F1B1941A62D8FCE3D28 /* AnimationHelpers.swift */,
+				5CA46DD2CDDC72D0A9DDCD97 /* HapticService.swift */,
+				0483A4AC0D875EB505FAB8E7 /* HeartColors.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		AD24074784D730719AF22B98 /* Blocking */ = {
+			isa = PBXGroup;
+			children = (
+				933DF272FADE7E41D35F2385 /* BlockingService.swift */,
+				2A673B91C78F23AC15604548 /* DeviceActivityService.swift */,
+				6C418F919B77D4F876B6E0E2 /* LockStateManager.swift */,
+			);
+			path = Blocking;
+			sourceTree = "<group>";
+		};
+		AD8A150158B7C69FFF980E78 /* HeartLockDeviceActivity */ = {
+			isa = PBXGroup;
+			children = (
+				8A23BED32E24AF61C2D842CF /* DeviceActivityExtension-Info.plist */,
+				937FE9E34219007CEC4DFD8E /* DeviceActivityMonitorExtension.swift */,
+				1E1FDA63302ECEFE7E63E29B /* HeartLockDeviceActivity.entitlements */,
+			);
+			path = HeartLockDeviceActivity;
+			sourceTree = "<group>";
+		};
+		ADED24034C4D705E11C525C0 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				134A372A2931518085D4B2D9 /* HomeCoordinator.swift */,
+				8E23167B311FC9B9CAF5FDD0 /* HomePageView.swift */,
+				8BD1A47FBFFC725BA2AF9323 /* HomeViewModel.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		CDCF5FB10E50B2F4A5CFCD70 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7D2681EDEA5B4F20B0ED761E /* HeartLock.app */,
+				06F8EF8CFF0A1DA4FF84C372 /* HeartLockDeviceActivity.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E8028FA93F0EE304F05E9644 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				1B899F0191D43C66D36AD4FA /* FirestoreService.swift */,
+				3575AC78F8F5CAD40A1471CB /* NotificationService.swift */,
+				E9A1D1016786D80BCB3BE940 /* PairingService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		F55F02DBAFBC82E0EF22A88F /* Pages */ = {
+			isa = PBXGroup;
+			children = (
+				63B078FE08CD6EE2DC787305 /* AppPickerPage.swift */,
+				5184CED7DAB65E260F8D5BD5 /* NamePage.swift */,
+				D4271716D001E52AEA002411 /* PartnerSetupPage.swift */,
+				9D7440AAAC665F44D30B1104 /* PermissionsPage.swift */,
+				CD8B8B076E140810A10A15D4 /* WelcomePage.swift */,
+			);
+			path = Pages;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3D2AB8733B9D86EB7ACBF82E /* HeartLockDeviceActivity */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D0522C8C4A099DA70B67A2EA /* Build configuration list for PBXNativeTarget "HeartLockDeviceActivity" */;
+			buildPhases = (
+				C13D7A90532BA5F5F0D91C6E /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HeartLockDeviceActivity;
+			packageProductDependencies = (
+			);
+			productName = HeartLockDeviceActivity;
+			productReference = 06F8EF8CFF0A1DA4FF84C372 /* HeartLockDeviceActivity.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		D350AC6F64A5EA47DD7DCC4B /* HeartLock */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 172DD24494DCC5E50931D354 /* Build configuration list for PBXNativeTarget "HeartLock" */;
+			buildPhases = (
+				486F9364CE79CDB93B19F9CE /* Sources */,
+				BF9729A43C6B1258A7825AA5 /* Frameworks */,
+				FE843F527A212D222018723B /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				87E6C0A35559B2C19DEA20BA /* PBXTargetDependency */,
+			);
+			name = HeartLock;
+			packageProductDependencies = (
+				6279137CB2EAA0E003F5CAA6 /* FirebaseAuth */,
+				21EECD7EF731684FAB35EF18 /* FirebaseFirestore */,
+				97A7CEF470C4646B920C0ACF /* FirebaseMessaging */,
+			);
+			productName = HeartLock;
+			productReference = 7D2681EDEA5B4F20B0ED761E /* HeartLock.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		11EE700F2FB913772D257664 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					3D2AB8733B9D86EB7ACBF82E = {
+						DevelopmentTeam = "";
+					};
+					D350AC6F64A5EA47DD7DCC4B = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = 820F54B69904043EE0D45352 /* Build configuration list for PBXProject "HeartLock" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 750BF8D65EEC7E061B37C80A;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				7C9AF2974417212CAB6E4711 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = CDCF5FB10E50B2F4A5CFCD70 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D350AC6F64A5EA47DD7DCC4B /* HeartLock */,
+				3D2AB8733B9D86EB7ACBF82E /* HeartLockDeviceActivity */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		486F9364CE79CDB93B19F9CE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C313E4430BEE7BA8FE7BC153 /* AnimationHelpers.swift in Sources */,
+				25D6FD372112C1792F5524B6 /* AppGroupStore.swift in Sources */,
+				B9611FE2A23E12280878F138 /* AppPickerPage.swift in Sources */,
+				7B60CD9C4611141BA85E44F9 /* AppRootView.swift in Sources */,
+				36D0E467118F60A0ED242025 /* AppViewModel.swift in Sources */,
+				3006319C9D21A7C5F9EB3677 /* AsyncButton.swift in Sources */,
+				CE8149CFEB24E6C4386D17CD /* BlockingService.swift in Sources */,
+				1B803401795554A7955D9E13 /* Color+Hex.swift in Sources */,
+				A030D437D8C4D9926D127F14 /* CoordinatedViewModifier.swift in Sources */,
+				FD4E7E558ED399EE85307653 /* CoordinatorBinding.swift in Sources */,
+				054A461F5612C063D70D9986 /* DeviceActivityService.swift in Sources */,
+				D30797E409CF6205D8A73FB0 /* ErrorBanner.swift in Sources */,
+				127FE20C73B5CDE615CB47C2 /* FirestoreService.swift in Sources */,
+				DF02F4B3500B6DEAEF0C053B /* HapticService.swift in Sources */,
+				1AF5A69456E24548BE4FA377 /* HeartButtonStyle.swift in Sources */,
+				B703A55ABCFF0AA72C65328F /* HeartColors.swift in Sources */,
+				901B5E9BDB6D599F71692D0A /* HeartLockApp.swift in Sources */,
+				DDEEF552700EEA4444308ED2 /* HeartLockView.swift in Sources */,
+				C8AB1792FC445B687F3BCB41 /* HomeCoordinator.swift in Sources */,
+				12A4E7211910C404D1D8F97C /* HomePageView.swift in Sources */,
+				3729299A4797A1333550E416 /* HomeViewModel.swift in Sources */,
+				5766D4B4717E176C138D80AF /* KeyStore.swift in Sources */,
+				609E4221B150578C727BD0A9 /* LockStateManager.swift in Sources */,
+				977E014D73455686FB071A10 /* MainAppCoordinator.swift in Sources */,
+				830E4335DF46DA37E26C393B /* MainAppCoordinatorView.swift in Sources */,
+				1D63B20D69256E1539B1336D /* NamePage.swift in Sources */,
+				9D061997DB9169D336912114 /* NavigationFlowCoordinator.swift in Sources */,
+				0062D918B76C876BC888AA46 /* NavigationItem.swift in Sources */,
+				8CEED7984718103DF8001D9C /* NavigationScreen.swift in Sources */,
+				CCBCB3266D55C89B25F41DC8 /* NavigationStackEmbed.swift in Sources */,
+				E9F9D1B1361E1B6E288271BC /* NavigationStackWithCoordinator.swift in Sources */,
+				F42592F9CB2182602E15A2AC /* NotificationService.swift in Sources */,
+				5DF8DC24CBE028A37736E328 /* OnboardingContainerView.swift in Sources */,
+				BAF1A1ED4E424F380C4C87C6 /* OnboardingCoordinator.swift in Sources */,
+				29524C8B013F4366AD66661B /* OnboardingPage.swift in Sources */,
+				6C8FDB3384B24EB60949A832 /* OnboardingPageContainerView.swift in Sources */,
+				F39559E32566014E733376D2 /* OnboardingViewModel.swift in Sources */,
+				83C9CBDC91C59B7839EF9AA2 /* PairingService.swift in Sources */,
+				0B5E00F18818CC9CF9269EBD /* PartnerSetupPage.swift in Sources */,
+				FB646F890323AE900E5CB5CD /* PermissionsPage.swift in Sources */,
+				BEF3DF604E360604515A4B67 /* SettingsCoordinator.swift in Sources */,
+				6029B17A8283FBBF48F0DB04 /* SettingsPageView.swift in Sources */,
+				6C8A2DCFF02B2560B158AA87 /* SettingsViewModel.swift in Sources */,
+				C90AFE3A93B533DD4535E00A /* SheetService.swift in Sources */,
+				154921D0CD4CE98846B228B7 /* SplashView.swift in Sources */,
+				B9D837D37C1328F84C877713 /* StreakBadge.swift in Sources */,
+				850F52837756C1039838E33F /* StreakCoordinator.swift in Sources */,
+				D190D5B20FFB4B2EE22B4E8E /* StreakPageView.swift in Sources */,
+				0917E1D26CE30E36B2E0C23B /* StreakViewModel.swift in Sources */,
+				E896D46CF622E5FE11D6FC76 /* UserDefault.swift in Sources */,
+				211F7BDE2039751048AB3ACC /* UserDefaultsStore.swift in Sources */,
+				A7CF520733AD38CF44A75DAE /* View+ReadSize.swift in Sources */,
+				9829E35F926236AD3C603591 /* ViewCoordinatorExtension.swift in Sources */,
+				2A5D0FAB693C3703607CE512 /* WelcomePage.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C13D7A90532BA5F5F0D91C6E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				767E6C5605B6F6F5FAF126DE /* DeviceActivityMonitorExtension.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		87E6C0A35559B2C19DEA20BA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3D2AB8733B9D86EB7ACBF82E /* HeartLockDeviceActivity */;
+			targetProxy = 36E09EFF9E0D6A8429BFBB24 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1D48948D8DAEF2D36A35F89F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		6D90A2F1E7372C704D280B51 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = HeartLock/HeartLock.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = HeartLock/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.heartlock.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A88141994FBC9BCEAFC748A8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = HeartLockDeviceActivity/HeartLockDeviceActivity.entitlements;
+				INFOPLIST_FILE = "HeartLockDeviceActivity/DeviceActivityExtension-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.heartlock.app.device-activity";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E76C352460272744026463EC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = HeartLock/HeartLock.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = HeartLock/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.heartlock.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		EFE9560117FB325FA8DCEFEF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = HeartLockDeviceActivity/HeartLockDeviceActivity.entitlements;
+				INFOPLIST_FILE = "HeartLockDeviceActivity/DeviceActivityExtension-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.heartlock.app.device-activity";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FCDA92381538010D4B53D22A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		172DD24494DCC5E50931D354 /* Build configuration list for PBXNativeTarget "HeartLock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E76C352460272744026463EC /* Debug */,
+				6D90A2F1E7372C704D280B51 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		820F54B69904043EE0D45352 /* Build configuration list for PBXProject "HeartLock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FCDA92381538010D4B53D22A /* Debug */,
+				1D48948D8DAEF2D36A35F89F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D0522C8C4A099DA70B67A2EA /* Build configuration list for PBXNativeTarget "HeartLockDeviceActivity" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EFE9560117FB325FA8DCEFEF /* Debug */,
+				A88141994FBC9BCEAFC748A8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		7C9AF2974417212CAB6E4711 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 10.20.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		21EECD7EF731684FAB35EF18 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7C9AF2974417212CAB6E4711 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		6279137CB2EAA0E003F5CAA6 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7C9AF2974417212CAB6E4711 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		97A7CEF470C4646B920C0ACF /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7C9AF2974417212CAB6E4711 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 11EE700F2FB913772D257664 /* Project object */;
+}
